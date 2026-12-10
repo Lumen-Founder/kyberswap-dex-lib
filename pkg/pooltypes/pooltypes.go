@@ -171,6 +171,7 @@ import (
 	"github.com/KyberNetwork/kyberswap-dex-lib/pkg/liquidity-source/printr"
 	prmfun "github.com/KyberNetwork/kyberswap-dex-lib/pkg/liquidity-source/prm-fun"
 	"github.com/KyberNetwork/kyberswap-dex-lib/pkg/liquidity-source/puffer/pufeth"
+	quartzbackstop "github.com/KyberNetwork/kyberswap-dex-lib/pkg/liquidity-source/quartz-backstop"
 	rangev3weighted "github.com/KyberNetwork/kyberswap-dex-lib/pkg/liquidity-source/range/weighted"
 	_ "github.com/KyberNetwork/kyberswap-dex-lib/pkg/liquidity-source/range/weighted/lazy"
 	"github.com/KyberNetwork/kyberswap-dex-lib/pkg/liquidity-source/renzo/ezeth"
@@ -532,6 +533,7 @@ type Types struct {
 	DaikonProp                 string
 	EfraProp                   string
 	SyntropiaProp              string
+	QuartzBackstop             string
 	RhammProp                  string
 	FermiProp                  string
 	Machima                    string
@@ -810,6 +812,7 @@ var (
 		DaikonProp:                 daikonprop.DexType,
 		EfraProp:                   efraprop.DexType,
 		SyntropiaProp:              syntropiaprop.DexType,
+		QuartzBackstop:             quartzbackstop.DexType,
 		RhammProp:                  rhammprop.DexType,
 		FermiProp:                  valueobject.ExchangeFermiProp,
 		Machima:                    machima.DexType,

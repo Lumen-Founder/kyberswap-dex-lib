@@ -285,6 +285,7 @@ const (
 	ExchangePrimeETH                    = "primeeth"
 	ExchangePrismProp                   = "prism-prop"
 	ExchangePufferPufETH                = "puffer-pufeth"
+	ExchangeQuartzBackstop              = "quartz-backstop"
 	ExchangeRaExchange                  = "ra-exchange"
 	ExchangeRaExchangeV2                = "ra-exchange-v2"
 	ExchangeRamses                      = "ramses"
